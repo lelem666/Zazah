@@ -1,0 +1,5 @@
+if(EXISTS "/workspace/build/tests/NetworkConfigGenerator_tests[1]_tests.cmake")
+  include("/workspace/build/tests/NetworkConfigGenerator_tests[1]_tests.cmake")
+else()
+  add_test(NetworkConfigGenerator_tests_NOT_BUILT NetworkConfigGenerator_tests_NOT_BUILT)
+endif()

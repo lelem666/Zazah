@@ -1,0 +1,108 @@
+/* Configuration générée automatiquement */
+/* Équipement: {{HOSTNAME}} */
+/* Type: {{DEVICE_TYPE}} */
+/* Date: {{TIMESTAMP}} */
+
+version 20.4R3;
+
+system {
+    host-name {{HOSTNAME}};
+    domain-name {{DOMAIN_NAME}};
+    time-zone {{TIMEZONE}};
+    
+    root-authentication {
+        encrypted-password "{{ROOT_PASSWORD}}";
+    }
+    
+    name-server {
+        8.8.8.8;
+        8.8.4.4;
+    }
+    
+    ntp {
+        server {{NTP_SERVER1}};
+        server {{NTP_SERVER2}};
+    }
+    
+    login {
+        user admin {
+            uid 2000;
+            class super-user;
+            authentication {
+                encrypted-password "{{ADMIN_PASSWORD}}";
+            }
+        }
+    }
+    
+    services {
+        ssh {
+            root-login allow;
+            protocol-version v2;
+        }
+        netconf {
+            ssh;
+        }
+        web-management {
+            http {
+                interface all;
+            }
+        }
+    }
+    
+    syslog {
+        user * {
+            any emergency;
+        }
+        file messages {
+            any notice;
+            authorization info;
+        }
+    }
+}
+
+chassis {
+    aggregated-devices {
+        ethernet {
+            device-count 8;
+        }
+    }
+}
+
+interfaces {
+    me0 {
+        unit 0 {
+            description "Interface de gestion";
+            family inet {
+                address {{MANAGEMENT_IP}}/{{MANAGEMENT_PREFIX}};
+            }
+        }
+    }
+}
+
+snmp {
+    location "{{LOCATION}}";
+    contact "{{CONTACT}}";
+    community {{SNMP_COMMUNITY}} {
+        authorization read-only;
+    }
+}
+
+routing-options {
+    static {
+        route 0.0.0.0/0 next-hop {{DEFAULT_GATEWAY}};
+    }
+}
+
+protocols {
+    lldp {
+        interface all;
+    }
+}
+
+ethernet-switching-options {
+    storm-control {
+        interface all;
+    }
+}
+
+/* Fin de configuration */
