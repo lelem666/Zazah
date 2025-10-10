@@ -1,0 +1,1709 @@
+Start testing: Oct 10 12:27 UTC
+----------------------------------------------------------
+1/63 Testing: NetworkDeviceTest.ConstructorSetsBasicProperties
+1/63 Test: NetworkDeviceTest.ConstructorSetsBasicProperties
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.ConstructorSetsBasicProperties" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.ConstructorSetsBasicProperties" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.ConstructorSetsBasicProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.ConstructorSetsBasicProperties
+[       OK ] NetworkDeviceTest.ConstructorSetsBasicProperties (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.ConstructorSetsBasicProperties" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.ConstructorSetsBasicProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/63 Testing: NetworkDeviceTest.SetManagementIP
+2/63 Test: NetworkDeviceTest.SetManagementIP
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.SetManagementIP" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.SetManagementIP" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.SetManagementIP
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.SetManagementIP
+[       OK ] NetworkDeviceTest.SetManagementIP (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.SetManagementIP" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.SetManagementIP" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/63 Testing: NetworkDeviceTest.AddInterface
+3/63 Test: NetworkDeviceTest.AddInterface
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.AddInterface" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.AddInterface" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.AddInterface
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.AddInterface
+[       OK ] NetworkDeviceTest.AddInterface (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.AddInterface" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.AddInterface" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/63 Testing: NetworkDeviceTest.AddVLAN
+4/63 Test: NetworkDeviceTest.AddVLAN
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.AddVLAN" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.AddVLAN" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.AddVLAN
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.AddVLAN
+[       OK ] NetworkDeviceTest.AddVLAN (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.AddVLAN" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.AddVLAN" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/63 Testing: NetworkDeviceTest.AddRoute
+5/63 Test: NetworkDeviceTest.AddRoute
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.AddRoute" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.AddRoute" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.AddRoute
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.AddRoute
+[       OK ] NetworkDeviceTest.AddRoute (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.AddRoute" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.AddRoute" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/63 Testing: NetworkDeviceTest.DuplicateInterfaceReplacement
+6/63 Test: NetworkDeviceTest.DuplicateInterfaceReplacement
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.DuplicateInterfaceReplacement" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.DuplicateInterfaceReplacement" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.DuplicateInterfaceReplacement
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.DuplicateInterfaceReplacement
+[       OK ] NetworkDeviceTest.DuplicateInterfaceReplacement (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.DuplicateInterfaceReplacement" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.DuplicateInterfaceReplacement" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/63 Testing: NetworkDeviceTest.DuplicateVLANReplacement
+7/63 Test: NetworkDeviceTest.DuplicateVLANReplacement
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.DuplicateVLANReplacement" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.DuplicateVLANReplacement" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.DuplicateVLANReplacement
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.DuplicateVLANReplacement
+[       OK ] NetworkDeviceTest.DuplicateVLANReplacement (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.DuplicateVLANReplacement" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.DuplicateVLANReplacement" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/63 Testing: NetworkDeviceTest.GetDeviceTypeString
+8/63 Test: NetworkDeviceTest.GetDeviceTypeString
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.GetDeviceTypeString" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.GetDeviceTypeString" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.GetDeviceTypeString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.GetDeviceTypeString
+[       OK ] NetworkDeviceTest.GetDeviceTypeString (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.GetDeviceTypeString" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.GetDeviceTypeString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+9/63 Testing: NetworkDeviceTest.GetVendorTypeString
+9/63 Test: NetworkDeviceTest.GetVendorTypeString
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.GetVendorTypeString" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.GetVendorTypeString" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.GetVendorTypeString
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.GetVendorTypeString
+[       OK ] NetworkDeviceTest.GetVendorTypeString (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.GetVendorTypeString" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.GetVendorTypeString" time elapsed: 00:00:00
+----------------------------------------------------------
+
+10/63 Testing: NetworkDeviceTest.EmptyHostnameThrowsException
+10/63 Test: NetworkDeviceTest.EmptyHostnameThrowsException
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=NetworkDeviceTest.EmptyHostnameThrowsException" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"NetworkDeviceTest.EmptyHostnameThrowsException" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = NetworkDeviceTest.EmptyHostnameThrowsException
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from NetworkDeviceTest
+[ RUN      ] NetworkDeviceTest.EmptyHostnameThrowsException
+[       OK ] NetworkDeviceTest.EmptyHostnameThrowsException (0 ms)
+[----------] 1 test from NetworkDeviceTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"NetworkDeviceTest.EmptyHostnameThrowsException" end time: Oct 10 12:27 UTC
+"NetworkDeviceTest.EmptyHostnameThrowsException" time elapsed: 00:00:00
+----------------------------------------------------------
+
+11/63 Testing: VendorTemplateTest.CiscoTemplateBasicProperties
+11/63 Test: VendorTemplateTest.CiscoTemplateBasicProperties
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.CiscoTemplateBasicProperties" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.CiscoTemplateBasicProperties" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.CiscoTemplateBasicProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.CiscoTemplateBasicProperties
+[       OK ] VendorTemplateTest.CiscoTemplateBasicProperties (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.CiscoTemplateBasicProperties" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.CiscoTemplateBasicProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+12/63 Testing: VendorTemplateTest.JuniperTemplateBasicProperties
+12/63 Test: VendorTemplateTest.JuniperTemplateBasicProperties
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.JuniperTemplateBasicProperties" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.JuniperTemplateBasicProperties" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.JuniperTemplateBasicProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.JuniperTemplateBasicProperties
+[       OK ] VendorTemplateTest.JuniperTemplateBasicProperties (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.JuniperTemplateBasicProperties" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.JuniperTemplateBasicProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+13/63 Testing: VendorTemplateTest.HuaweiTemplateBasicProperties
+13/63 Test: VendorTemplateTest.HuaweiTemplateBasicProperties
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.HuaweiTemplateBasicProperties" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.HuaweiTemplateBasicProperties" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.HuaweiTemplateBasicProperties
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.HuaweiTemplateBasicProperties
+[       OK ] VendorTemplateTest.HuaweiTemplateBasicProperties (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.HuaweiTemplateBasicProperties" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.HuaweiTemplateBasicProperties" time elapsed: 00:00:00
+----------------------------------------------------------
+
+14/63 Testing: VendorTemplateTest.ValidateIPAddress
+14/63 Test: VendorTemplateTest.ValidateIPAddress
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.ValidateIPAddress" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.ValidateIPAddress" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.ValidateIPAddress
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.ValidateIPAddress
+[       OK ] VendorTemplateTest.ValidateIPAddress (2 ms)
+[----------] 1 test from VendorTemplateTest (2 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (2 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.ValidateIPAddress" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.ValidateIPAddress" time elapsed: 00:00:00
+----------------------------------------------------------
+
+15/63 Testing: VendorTemplateTest.ValidateVLANID
+15/63 Test: VendorTemplateTest.ValidateVLANID
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.ValidateVLANID" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.ValidateVLANID" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.ValidateVLANID
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.ValidateVLANID
+[       OK ] VendorTemplateTest.ValidateVLANID (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.ValidateVLANID" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.ValidateVLANID" time elapsed: 00:00:00
+----------------------------------------------------------
+
+16/63 Testing: VendorTemplateTest.CiscoHostnameValidation
+16/63 Test: VendorTemplateTest.CiscoHostnameValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.CiscoHostnameValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.CiscoHostnameValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.CiscoHostnameValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.CiscoHostnameValidation
+[       OK ] VendorTemplateTest.CiscoHostnameValidation (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.CiscoHostnameValidation" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.CiscoHostnameValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+17/63 Testing: VendorTemplateTest.CiscoInterfaceNameValidation
+17/63 Test: VendorTemplateTest.CiscoInterfaceNameValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.CiscoInterfaceNameValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.CiscoInterfaceNameValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.CiscoInterfaceNameValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.CiscoInterfaceNameValidation
+[       OK ] VendorTemplateTest.CiscoInterfaceNameValidation (9 ms)
+[----------] 1 test from VendorTemplateTest (9 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (9 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.CiscoInterfaceNameValidation" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.CiscoInterfaceNameValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+18/63 Testing: VendorTemplateTest.JuniperHostnameValidation
+18/63 Test: VendorTemplateTest.JuniperHostnameValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.JuniperHostnameValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.JuniperHostnameValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.JuniperHostnameValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.JuniperHostnameValidation
+[       OK ] VendorTemplateTest.JuniperHostnameValidation (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.JuniperHostnameValidation" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.JuniperHostnameValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+19/63 Testing: VendorTemplateTest.JuniperInterfaceNameValidation
+19/63 Test: VendorTemplateTest.JuniperInterfaceNameValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.JuniperInterfaceNameValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.JuniperInterfaceNameValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.JuniperInterfaceNameValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.JuniperInterfaceNameValidation
+[       OK ] VendorTemplateTest.JuniperInterfaceNameValidation (8 ms)
+[----------] 1 test from VendorTemplateTest (8 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (9 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.JuniperInterfaceNameValidation" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.JuniperInterfaceNameValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+20/63 Testing: VendorTemplateTest.HuaweiHostnameValidation
+20/63 Test: VendorTemplateTest.HuaweiHostnameValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.HuaweiHostnameValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.HuaweiHostnameValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.HuaweiHostnameValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.HuaweiHostnameValidation
+[       OK ] VendorTemplateTest.HuaweiHostnameValidation (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.HuaweiHostnameValidation" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.HuaweiHostnameValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+21/63 Testing: VendorTemplateTest.HuaweiInterfaceNameValidation
+21/63 Test: VendorTemplateTest.HuaweiInterfaceNameValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.HuaweiInterfaceNameValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.HuaweiInterfaceNameValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.HuaweiInterfaceNameValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.HuaweiInterfaceNameValidation
+[       OK ] VendorTemplateTest.HuaweiInterfaceNameValidation (9 ms)
+[----------] 1 test from VendorTemplateTest (9 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (9 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.HuaweiInterfaceNameValidation" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.HuaweiInterfaceNameValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+22/63 Testing: VendorTemplateTest.GenerateBasicConfig
+22/63 Test: VendorTemplateTest.GenerateBasicConfig
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.GenerateBasicConfig" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.GenerateBasicConfig" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.GenerateBasicConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.GenerateBasicConfig
+[       OK ] VendorTemplateTest.GenerateBasicConfig (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.GenerateBasicConfig" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.GenerateBasicConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+23/63 Testing: VendorTemplateTest.GenerateInterfaceConfig
+23/63 Test: VendorTemplateTest.GenerateInterfaceConfig
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.GenerateInterfaceConfig" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.GenerateInterfaceConfig" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.GenerateInterfaceConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.GenerateInterfaceConfig
+[       OK ] VendorTemplateTest.GenerateInterfaceConfig (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.GenerateInterfaceConfig" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.GenerateInterfaceConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+24/63 Testing: VendorTemplateTest.GenerateVLANConfig
+24/63 Test: VendorTemplateTest.GenerateVLANConfig
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.GenerateVLANConfig" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.GenerateVLANConfig" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.GenerateVLANConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.GenerateVLANConfig
+[       OK ] VendorTemplateTest.GenerateVLANConfig (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.GenerateVLANConfig" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.GenerateVLANConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+25/63 Testing: VendorTemplateTest.VendorTemplateFactory
+25/63 Test: VendorTemplateTest.VendorTemplateFactory
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VendorTemplateTest.VendorTemplateFactory" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VendorTemplateTest.VendorTemplateFactory" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VendorTemplateTest.VendorTemplateFactory
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VendorTemplateTest
+[ RUN      ] VendorTemplateTest.VendorTemplateFactory
+[       OK ] VendorTemplateTest.VendorTemplateFactory (0 ms)
+[----------] 1 test from VendorTemplateTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VendorTemplateTest.VendorTemplateFactory" end time: Oct 10 12:27 UTC
+"VendorTemplateTest.VendorTemplateFactory" time elapsed: 00:00:00
+----------------------------------------------------------
+
+26/63 Testing: ConfigValidatorTest.ValidDevicePassesValidation
+26/63 Test: ConfigValidatorTest.ValidDevicePassesValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.ValidDevicePassesValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.ValidDevicePassesValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.ValidDevicePassesValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.ValidDevicePassesValidation
+[       OK ] ConfigValidatorTest.ValidDevicePassesValidation (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.ValidDevicePassesValidation" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.ValidDevicePassesValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+27/63 Testing: ConfigValidatorTest.InvalidIPAddressFailsValidation
+27/63 Test: ConfigValidatorTest.InvalidIPAddressFailsValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.InvalidIPAddressFailsValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.InvalidIPAddressFailsValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.InvalidIPAddressFailsValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.InvalidIPAddressFailsValidation
+[       OK ] ConfigValidatorTest.InvalidIPAddressFailsValidation (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.InvalidIPAddressFailsValidation" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.InvalidIPAddressFailsValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+28/63 Testing: ConfigValidatorTest.DuplicateVLANsFailValidation
+28/63 Test: ConfigValidatorTest.DuplicateVLANsFailValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.DuplicateVLANsFailValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.DuplicateVLANsFailValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.DuplicateVLANsFailValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.DuplicateVLANsFailValidation
+/workspace/tests/test_ConfigValidator.cpp:66: Failure
+Value of: result.is_valid
+  Actual: true
+Expected: false
+/workspace/tests/test_ConfigValidator.cpp:67: Failure
+Value of: result.errors.empty()
+  Actual: true
+Expected: false
+[  FAILED  ] ConfigValidatorTest.DuplicateVLANsFailValidation (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] ConfigValidatorTest.DuplicateVLANsFailValidation
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"ConfigValidatorTest.DuplicateVLANsFailValidation" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.DuplicateVLANsFailValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+29/63 Testing: ConfigValidatorTest.InvalidVLANIDFailsValidation
+29/63 Test: ConfigValidatorTest.InvalidVLANIDFailsValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.InvalidVLANIDFailsValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.InvalidVLANIDFailsValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.InvalidVLANIDFailsValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.InvalidVLANIDFailsValidation
+[       OK ] ConfigValidatorTest.InvalidVLANIDFailsValidation (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.InvalidVLANIDFailsValidation" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.InvalidVLANIDFailsValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+30/63 Testing: ConfigValidatorTest.DuplicateInterfacesFailValidation
+30/63 Test: ConfigValidatorTest.DuplicateInterfacesFailValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.DuplicateInterfacesFailValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.DuplicateInterfacesFailValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.DuplicateInterfacesFailValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.DuplicateInterfacesFailValidation
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"ConfigValidatorTest.DuplicateInterfacesFailValidation" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.DuplicateInterfacesFailValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+31/63 Testing: ConfigValidatorTest.ValidationResultAddError
+31/63 Test: ConfigValidatorTest.ValidationResultAddError
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.ValidationResultAddError" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.ValidationResultAddError" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.ValidationResultAddError
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.ValidationResultAddError
+[       OK ] ConfigValidatorTest.ValidationResultAddError (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.ValidationResultAddError" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.ValidationResultAddError" time elapsed: 00:00:00
+----------------------------------------------------------
+
+32/63 Testing: ConfigValidatorTest.ValidationResultAddWarning
+32/63 Test: ConfigValidatorTest.ValidationResultAddWarning
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.ValidationResultAddWarning" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.ValidationResultAddWarning" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.ValidationResultAddWarning
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.ValidationResultAddWarning
+[       OK ] ConfigValidatorTest.ValidationResultAddWarning (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.ValidationResultAddWarning" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.ValidationResultAddWarning" time elapsed: 00:00:00
+----------------------------------------------------------
+
+33/63 Testing: ConfigValidatorTest.EnableDisableRules
+33/63 Test: ConfigValidatorTest.EnableDisableRules
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.EnableDisableRules" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.EnableDisableRules" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.EnableDisableRules
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.EnableDisableRules
+[       OK ] ConfigValidatorTest.EnableDisableRules (4 ms)
+[----------] 1 test from ConfigValidatorTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (4 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.EnableDisableRules" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.EnableDisableRules" time elapsed: 00:00:00
+----------------------------------------------------------
+
+34/63 Testing: ConfigValidatorTest.GetValidationReport
+34/63 Test: ConfigValidatorTest.GetValidationReport
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.GetValidationReport" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.GetValidationReport" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.GetValidationReport
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.GetValidationReport
+[       OK ] ConfigValidatorTest.GetValidationReport (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.GetValidationReport" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.GetValidationReport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+35/63 Testing: ConfigValidatorTest.AvailableRules
+35/63 Test: ConfigValidatorTest.AvailableRules
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigValidatorTest.AvailableRules" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigValidatorTest.AvailableRules" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigValidatorTest.AvailableRules
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigValidatorTest
+[ RUN      ] ConfigValidatorTest.AvailableRules
+[       OK ] ConfigValidatorTest.AvailableRules (0 ms)
+[----------] 1 test from ConfigValidatorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigValidatorTest.AvailableRules" end time: Oct 10 12:27 UTC
+"ConfigValidatorTest.AvailableRules" time elapsed: 00:00:00
+----------------------------------------------------------
+
+36/63 Testing: VersionManagerTest.SaveAndLoadVersion
+36/63 Test: VersionManagerTest.SaveAndLoadVersion
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.SaveAndLoadVersion" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.SaveAndLoadVersion" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.SaveAndLoadVersion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.SaveAndLoadVersion
+[       OK ] VersionManagerTest.SaveAndLoadVersion (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.SaveAndLoadVersion" end time: Oct 10 12:27 UTC
+"VersionManagerTest.SaveAndLoadVersion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+37/63 Testing: VersionManagerTest.ListVersions
+37/63 Test: VersionManagerTest.ListVersions
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.ListVersions" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.ListVersions" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.ListVersions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.ListVersions
+[       OK ] VersionManagerTest.ListVersions (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.ListVersions" end time: Oct 10 12:27 UTC
+"VersionManagerTest.ListVersions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+38/63 Testing: VersionManagerTest.GetLatestVersion
+38/63 Test: VersionManagerTest.GetLatestVersion
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.GetLatestVersion" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.GetLatestVersion" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.GetLatestVersion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.GetLatestVersion
+[       OK ] VersionManagerTest.GetLatestVersion (21 ms)
+[----------] 1 test from VersionManagerTest (21 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (21 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.GetLatestVersion" end time: Oct 10 12:27 UTC
+"VersionManagerTest.GetLatestVersion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+39/63 Testing: VersionManagerTest.SearchVersions
+39/63 Test: VersionManagerTest.SearchVersions
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.SearchVersions" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.SearchVersions" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.SearchVersions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.SearchVersions
+[       OK ] VersionManagerTest.SearchVersions (1 ms)
+[----------] 1 test from VersionManagerTest (1 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (1 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.SearchVersions" end time: Oct 10 12:27 UTC
+"VersionManagerTest.SearchVersions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+40/63 Testing: VersionManagerTest.DeleteVersion
+40/63 Test: VersionManagerTest.DeleteVersion
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.DeleteVersion" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.DeleteVersion" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.DeleteVersion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.DeleteVersion
+[       OK ] VersionManagerTest.DeleteVersion (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.DeleteVersion" end time: Oct 10 12:27 UTC
+"VersionManagerTest.DeleteVersion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+41/63 Testing: VersionManagerTest.CompareVersions
+41/63 Test: VersionManagerTest.CompareVersions
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.CompareVersions" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.CompareVersions" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.CompareVersions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.CompareVersions
+[       OK ] VersionManagerTest.CompareVersions (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.CompareVersions" end time: Oct 10 12:27 UTC
+"VersionManagerTest.CompareVersions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+42/63 Testing: VersionManagerTest.GetVersionStatistics
+42/63 Test: VersionManagerTest.GetVersionStatistics
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.GetVersionStatistics" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.GetVersionStatistics" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.GetVersionStatistics
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.GetVersionStatistics
+[       OK ] VersionManagerTest.GetVersionStatistics (4 ms)
+[----------] 1 test from VersionManagerTest (4 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (5 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.GetVersionStatistics" end time: Oct 10 12:27 UTC
+"VersionManagerTest.GetVersionStatistics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+43/63 Testing: VersionManagerTest.GenerateVersionReport
+43/63 Test: VersionManagerTest.GenerateVersionReport
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.GenerateVersionReport" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.GenerateVersionReport" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.GenerateVersionReport
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.GenerateVersionReport
+[       OK ] VersionManagerTest.GenerateVersionReport (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.GenerateVersionReport" end time: Oct 10 12:27 UTC
+"VersionManagerTest.GenerateVersionReport" time elapsed: 00:00:00
+----------------------------------------------------------
+
+44/63 Testing: VersionManagerTest.ArchiveOldVersions
+44/63 Test: VersionManagerTest.ArchiveOldVersions
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.ArchiveOldVersions" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.ArchiveOldVersions" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.ArchiveOldVersions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.ArchiveOldVersions
+[       OK ] VersionManagerTest.ArchiveOldVersions (52 ms)
+[----------] 1 test from VersionManagerTest (52 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (52 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.ArchiveOldVersions" end time: Oct 10 12:27 UTC
+"VersionManagerTest.ArchiveOldVersions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+45/63 Testing: VersionManagerTest.LoadNonExistentVersion
+45/63 Test: VersionManagerTest.LoadNonExistentVersion
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.LoadNonExistentVersion" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.LoadNonExistentVersion" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.LoadNonExistentVersion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.LoadNonExistentVersion
+[       OK ] VersionManagerTest.LoadNonExistentVersion (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.LoadNonExistentVersion" end time: Oct 10 12:27 UTC
+"VersionManagerTest.LoadNonExistentVersion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+46/63 Testing: VersionManagerTest.DeleteNonExistentVersion
+46/63 Test: VersionManagerTest.DeleteNonExistentVersion
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.DeleteNonExistentVersion" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.DeleteNonExistentVersion" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.DeleteNonExistentVersion
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.DeleteNonExistentVersion
+[       OK ] VersionManagerTest.DeleteNonExistentVersion (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.DeleteNonExistentVersion" end time: Oct 10 12:27 UTC
+"VersionManagerTest.DeleteNonExistentVersion" time elapsed: 00:00:00
+----------------------------------------------------------
+
+47/63 Testing: VersionManagerTest.EmptyDeviceVersions
+47/63 Test: VersionManagerTest.EmptyDeviceVersions
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=VersionManagerTest.EmptyDeviceVersions" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"VersionManagerTest.EmptyDeviceVersions" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = VersionManagerTest.EmptyDeviceVersions
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from VersionManagerTest
+[ RUN      ] VersionManagerTest.EmptyDeviceVersions
+[       OK ] VersionManagerTest.EmptyDeviceVersions (0 ms)
+[----------] 1 test from VersionManagerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"VersionManagerTest.EmptyDeviceVersions" end time: Oct 10 12:27 UTC
+"VersionManagerTest.EmptyDeviceVersions" time elapsed: 00:00:00
+----------------------------------------------------------
+
+48/63 Testing: ConfigGeneratorTest.GenerateBasicConfiguration
+48/63 Test: ConfigGeneratorTest.GenerateBasicConfiguration
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerateBasicConfiguration" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerateBasicConfiguration" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerateBasicConfiguration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerateBasicConfiguration
+/workspace/tests/test_ConfigGenerator.cpp:49: Failure
+Expected: (result.generation_time.count()) > (0), actual: 0 vs 0
+[  FAILED  ] ConfigGeneratorTest.GenerateBasicConfiguration (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] ConfigGeneratorTest.GenerateBasicConfiguration
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"ConfigGeneratorTest.GenerateBasicConfiguration" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerateBasicConfiguration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+49/63 Testing: ConfigGeneratorTest.GenerateConfigurationWithValidation
+49/63 Test: ConfigGeneratorTest.GenerateConfigurationWithValidation
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerateConfigurationWithValidation" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerateConfigurationWithValidation" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerateConfigurationWithValidation
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerateConfigurationWithValidation
+[       OK ] ConfigGeneratorTest.GenerateConfigurationWithValidation (6 ms)
+[----------] 1 test from ConfigGeneratorTest (6 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (6 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.GenerateConfigurationWithValidation" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerateConfigurationWithValidation" time elapsed: 00:00:00
+----------------------------------------------------------
+
+50/63 Testing: ConfigGeneratorTest.GenerateConfigurationWithTimestamp
+50/63 Test: ConfigGeneratorTest.GenerateConfigurationWithTimestamp
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerateConfigurationWithTimestamp" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerateConfigurationWithTimestamp" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerateConfigurationWithTimestamp
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerateConfigurationWithTimestamp
+[       OK ] ConfigGeneratorTest.GenerateConfigurationWithTimestamp (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.GenerateConfigurationWithTimestamp" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerateConfigurationWithTimestamp" time elapsed: 00:00:00
+----------------------------------------------------------
+
+51/63 Testing: ConfigGeneratorTest.GenerateBasicConfigByVendor
+51/63 Test: ConfigGeneratorTest.GenerateBasicConfigByVendor
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerateBasicConfigByVendor" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerateBasicConfigByVendor" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerateBasicConfigByVendor
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerateBasicConfigByVendor
+[       OK ] ConfigGeneratorTest.GenerateBasicConfigByVendor (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.GenerateBasicConfigByVendor" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerateBasicConfigByVendor" time elapsed: 00:00:00
+----------------------------------------------------------
+
+52/63 Testing: ConfigGeneratorTest.GenerateInterfaceConfig
+52/63 Test: ConfigGeneratorTest.GenerateInterfaceConfig
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerateInterfaceConfig" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerateInterfaceConfig" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerateInterfaceConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerateInterfaceConfig
+[       OK ] ConfigGeneratorTest.GenerateInterfaceConfig (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.GenerateInterfaceConfig" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerateInterfaceConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+53/63 Testing: ConfigGeneratorTest.GenerateVLANConfig
+53/63 Test: ConfigGeneratorTest.GenerateVLANConfig
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerateVLANConfig" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerateVLANConfig" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerateVLANConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerateVLANConfig
+[       OK ] ConfigGeneratorTest.GenerateVLANConfig (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.GenerateVLANConfig" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerateVLANConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+54/63 Testing: ConfigGeneratorTest.GenerateSecurityConfig
+54/63 Test: ConfigGeneratorTest.GenerateSecurityConfig
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerateSecurityConfig" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerateSecurityConfig" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerateSecurityConfig
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerateSecurityConfig
+[       OK ] ConfigGeneratorTest.GenerateSecurityConfig (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.GenerateSecurityConfig" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerateSecurityConfig" time elapsed: 00:00:00
+----------------------------------------------------------
+
+55/63 Testing: ConfigGeneratorTest.BatchConfiguration
+55/63 Test: ConfigGeneratorTest.BatchConfiguration
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.BatchConfiguration" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.BatchConfiguration" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.BatchConfiguration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.BatchConfiguration
+[       OK ] ConfigGeneratorTest.BatchConfiguration (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.BatchConfiguration" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.BatchConfiguration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+56/63 Testing: ConfigGeneratorTest.PreviewConfiguration
+56/63 Test: ConfigGeneratorTest.PreviewConfiguration
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.PreviewConfiguration" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.PreviewConfiguration" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.PreviewConfiguration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.PreviewConfiguration
+[       OK ] ConfigGeneratorTest.PreviewConfiguration (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.PreviewConfiguration" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.PreviewConfiguration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+57/63 Testing: ConfigGeneratorTest.FormatConfigurationAsJSON
+57/63 Test: ConfigGeneratorTest.FormatConfigurationAsJSON
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.FormatConfigurationAsJSON" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.FormatConfigurationAsJSON" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.FormatConfigurationAsJSON
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.FormatConfigurationAsJSON
+/workspace/tests/test_ConfigGenerator.cpp:174: Failure
+Value of: result.success
+  Actual: false
+Expected: true
+/workspace/tests/test_ConfigGenerator.cpp:175: Failure
+Value of: result.configuration.empty()
+  Actual: true
+Expected: false
+/workspace/tests/test_ConfigGenerator.cpp:178: Failure
+Expected: (result.configuration.find("\"device_info\"")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+/workspace/tests/test_ConfigGenerator.cpp:179: Failure
+Expected: (result.configuration.find("\"configuration\"")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+/workspace/tests/test_ConfigGenerator.cpp:180: Failure
+Expected: (result.configuration.find("\"hostname\"")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+[  FAILED  ] ConfigGeneratorTest.FormatConfigurationAsJSON (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] ConfigGeneratorTest.FormatConfigurationAsJSON
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"ConfigGeneratorTest.FormatConfigurationAsJSON" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.FormatConfigurationAsJSON" time elapsed: 00:00:00
+----------------------------------------------------------
+
+58/63 Testing: ConfigGeneratorTest.FormatConfigurationAsXML
+58/63 Test: ConfigGeneratorTest.FormatConfigurationAsXML
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.FormatConfigurationAsXML" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.FormatConfigurationAsXML" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.FormatConfigurationAsXML
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.FormatConfigurationAsXML
+/workspace/tests/test_ConfigGenerator.cpp:190: Failure
+Value of: result.success
+  Actual: false
+Expected: true
+/workspace/tests/test_ConfigGenerator.cpp:191: Failure
+Value of: result.configuration.empty()
+  Actual: true
+Expected: false
+/workspace/tests/test_ConfigGenerator.cpp:194: Failure
+Expected: (result.configuration.find("<?xml version=\"1.0\"")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+/workspace/tests/test_ConfigGenerator.cpp:195: Failure
+Expected: (result.configuration.find("<network_configuration>")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+/workspace/tests/test_ConfigGenerator.cpp:196: Failure
+Expected: (result.configuration.find("<device_info>")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+/workspace/tests/test_ConfigGenerator.cpp:197: Failure
+Expected: (result.configuration.find("</network_configuration>")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+[  FAILED  ] ConfigGeneratorTest.FormatConfigurationAsXML (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] ConfigGeneratorTest.FormatConfigurationAsXML
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Failed.
+"ConfigGeneratorTest.FormatConfigurationAsXML" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.FormatConfigurationAsXML" time elapsed: 00:00:00
+----------------------------------------------------------
+
+59/63 Testing: ConfigGeneratorTest.FormatConfigurationAsYAML
+59/63 Test: ConfigGeneratorTest.FormatConfigurationAsYAML
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.FormatConfigurationAsYAML" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.FormatConfigurationAsYAML" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.FormatConfigurationAsYAML
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.FormatConfigurationAsYAML
+/workspace/tests/test_ConfigGenerator.cpp:207: Failure
+Value of: result.success
+  Actual: false
+Expected: true
+/workspace/tests/test_ConfigGenerator.cpp:208: Failure
+Value of: result.configuration.empty()
+  Actual: true
+Expected: false
+/workspace/tests/test_ConfigGenerator.cpp:211: Failure
+Expected: (result.configuration.find("device_info:")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+/workspace/tests/test_ConfigGenerator.cpp:212: Failure
+Expected: (result.configuration.find("hostname:")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+/workspace/tests/test_ConfigGenerator.cpp:213: Failure
+Expected: (result.configuration.find("configuration: |")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615
+[  FAILED  ] ConfigGeneratorTest.FormatConfigurationAsYAML (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 0 tests.
+[  FAILED  ] 1 test, listed below:
+[  FAILED  ] ConfigGeneratorTest.FormatConfigurationAsYAML
+
+ 1 FAILED TEST
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Failed.
+"ConfigGeneratorTest.FormatConfigurationAsYAML" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.FormatConfigurationAsYAML" time elapsed: 00:00:00
+----------------------------------------------------------
+
+60/63 Testing: ConfigGeneratorTest.ExportConfiguration
+60/63 Test: ConfigGeneratorTest.ExportConfiguration
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.ExportConfiguration" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.ExportConfiguration" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.ExportConfiguration
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.ExportConfiguration
+[       OK ] ConfigGeneratorTest.ExportConfiguration (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.ExportConfiguration" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.ExportConfiguration" time elapsed: 00:00:00
+----------------------------------------------------------
+
+61/63 Testing: ConfigGeneratorTest.ListAvailableTemplates
+61/63 Test: ConfigGeneratorTest.ListAvailableTemplates
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.ListAvailableTemplates" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.ListAvailableTemplates" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.ListAvailableTemplates
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.ListAvailableTemplates
+[       OK ] ConfigGeneratorTest.ListAvailableTemplates (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.ListAvailableTemplates" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.ListAvailableTemplates" time elapsed: 00:00:00
+----------------------------------------------------------
+
+62/63 Testing: ConfigGeneratorTest.GenerationStatistics
+62/63 Test: ConfigGeneratorTest.GenerationStatistics
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.GenerationStatistics" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.GenerationStatistics" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.GenerationStatistics
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.GenerationStatistics
+[       OK ] ConfigGeneratorTest.GenerationStatistics (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.GenerationStatistics" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.GenerationStatistics" time elapsed: 00:00:00
+----------------------------------------------------------
+
+63/63 Testing: ConfigGeneratorTest.InvalidVendorHandling
+63/63 Test: ConfigGeneratorTest.InvalidVendorHandling
+Command: "/workspace/build/tests/NetworkConfigGenerator_tests" "--gtest_filter=ConfigGeneratorTest.InvalidVendorHandling" "--gtest_also_run_disabled_tests"
+Directory: /workspace/build/tests
+"ConfigGeneratorTest.InvalidVendorHandling" start time: Oct 10 12:27 UTC
+Output:
+----------------------------------------------------------
+Note: Google Test filter = ConfigGeneratorTest.InvalidVendorHandling
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from ConfigGeneratorTest
+[ RUN      ] ConfigGeneratorTest.InvalidVendorHandling
+[       OK ] ConfigGeneratorTest.InvalidVendorHandling (0 ms)
+[----------] 1 test from ConfigGeneratorTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ConfigGeneratorTest.InvalidVendorHandling" end time: Oct 10 12:27 UTC
+"ConfigGeneratorTest.InvalidVendorHandling" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Oct 10 12:27 UTC

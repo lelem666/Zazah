@@ -1,0 +1,70 @@
+NetworkDeviceTest.ConstructorSetsBasicProperties 1 0.00830065
+NetworkDeviceTest.SetManagementIP 1 0.00426978
+NetworkDeviceTest.AddInterface 1 0.00391063
+NetworkDeviceTest.AddVLAN 1 0.0070933
+NetworkDeviceTest.AddRoute 1 0.00811867
+NetworkDeviceTest.DuplicateInterfaceReplacement 1 0.00321376
+NetworkDeviceTest.DuplicateVLANReplacement 1 0.0027804
+NetworkDeviceTest.GetDeviceTypeString 1 0.00436422
+NetworkDeviceTest.GetVendorTypeString 1 0.00274361
+NetworkDeviceTest.EmptyHostnameThrowsException 1 0.00326766
+VendorTemplateTest.CiscoTemplateBasicProperties 1 0.00389337
+VendorTemplateTest.JuniperTemplateBasicProperties 1 0.00275477
+VendorTemplateTest.HuaweiTemplateBasicProperties 1 0.00450572
+VendorTemplateTest.ValidateIPAddress 1 0.00497749
+VendorTemplateTest.ValidateVLANID 1 0.00307067
+VendorTemplateTest.CiscoHostnameValidation 1 0.00462767
+VendorTemplateTest.CiscoInterfaceNameValidation 1 0.0167532
+VendorTemplateTest.JuniperHostnameValidation 1 0.00633667
+VendorTemplateTest.JuniperInterfaceNameValidation 1 0.0121479
+VendorTemplateTest.HuaweiHostnameValidation 1 0.00395645
+VendorTemplateTest.HuaweiInterfaceNameValidation 1 0.0155674
+VendorTemplateTest.GenerateBasicConfig 1 0.00354529
+VendorTemplateTest.GenerateInterfaceConfig 1 0.00671163
+VendorTemplateTest.GenerateVLANConfig 1 0.00320134
+VendorTemplateTest.VendorTemplateFactory 1 0.00306032
+ConfigValidatorTest.ValidDevicePassesValidation 1 0.00485494
+ConfigValidatorTest.InvalidIPAddressFailsValidation 1 0.00409727
+ConfigValidatorTest.DuplicateVLANsFailValidation 0 0
+ConfigValidatorTest.InvalidVLANIDFailsValidation 1 0.00378448
+ConfigValidatorTest.DuplicateInterfacesFailValidation 0 0
+ConfigValidatorTest.ValidationResultAddError 1 0.00316845
+ConfigValidatorTest.ValidationResultAddWarning 1 0.0063401
+ConfigValidatorTest.EnableDisableRules 1 0.00762441
+ConfigValidatorTest.GetValidationReport 1 0.00383522
+ConfigValidatorTest.AvailableRules 1 0.00313628
+VersionManagerTest.SaveAndLoadVersion 1 0.00476529
+VersionManagerTest.ListVersions 1 0.00371584
+VersionManagerTest.GetLatestVersion 1 0.0242557
+VersionManagerTest.SearchVersions 1 0.0139252
+VersionManagerTest.DeleteVersion 1 0.00525045
+VersionManagerTest.CompareVersions 1 0.00483564
+VersionManagerTest.GetVersionStatistics 1 0.0106998
+VersionManagerTest.GenerateVersionReport 1 0.0039999
+VersionManagerTest.ArchiveOldVersions 1 0.055501
+VersionManagerTest.LoadNonExistentVersion 1 0.00405482
+VersionManagerTest.DeleteNonExistentVersion 1 0.00426277
+VersionManagerTest.EmptyDeviceVersions 1 0.00735099
+ConfigGeneratorTest.GenerateBasicConfiguration 0 0
+ConfigGeneratorTest.GenerateConfigurationWithValidation 1 0.0129254
+ConfigGeneratorTest.GenerateConfigurationWithTimestamp 1 0.00331613
+ConfigGeneratorTest.GenerateBasicConfigByVendor 1 0.00429649
+ConfigGeneratorTest.GenerateInterfaceConfig 1 0.00387924
+ConfigGeneratorTest.GenerateVLANConfig 1 0.00293885
+ConfigGeneratorTest.GenerateSecurityConfig 1 0.00274973
+ConfigGeneratorTest.BatchConfiguration 1 0.00712066
+ConfigGeneratorTest.PreviewConfiguration 1 0.0071926
+ConfigGeneratorTest.FormatConfigurationAsJSON 0 0
+ConfigGeneratorTest.FormatConfigurationAsXML 0 0
+ConfigGeneratorTest.FormatConfigurationAsYAML 0 0
+ConfigGeneratorTest.ExportConfiguration 1 0.0089364
+ConfigGeneratorTest.ListAvailableTemplates 1 0.00297916
+ConfigGeneratorTest.GenerationStatistics 1 0.00401026
+ConfigGeneratorTest.InvalidVendorHandling 1 0.00531873
+---
+ConfigValidatorTest.DuplicateVLANsFailValidation
+ConfigValidatorTest.DuplicateInterfacesFailValidation
+ConfigGeneratorTest.GenerateBasicConfiguration
+ConfigGeneratorTest.FormatConfigurationAsJSON
+ConfigGeneratorTest.FormatConfigurationAsXML
+ConfigGeneratorTest.FormatConfigurationAsYAML

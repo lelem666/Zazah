@@ -1,0 +1,63 @@
+# Configuration générée automatiquement
+# Équipement: {{HOSTNAME}}
+# Type: {{DEVICE_TYPE}}
+# Date: {{TIMESTAMP}}
+#
+version 8.180
+#
+sysname {{HOSTNAME}}
+#
+clock timezone {{TIMEZONE}} add 00:00:00
+#
+vlan batch 1
+#
+domain {{DOMAIN_NAME}}
+#
+aaa
+ authentication-scheme default
+ authorization-scheme default
+ accounting-scheme default
+ domain default
+ domain default_admin
+ local-user admin password irreversible-cipher {{ADMIN_PASSWORD}}
+ local-user admin privilege level 15
+ local-user admin service-type ssh terminal
+#
+interface MEth0/0/1
+ description Interface de gestion
+ ip address {{MANAGEMENT_IP}} {{MANAGEMENT_MASK}}
+ undo shutdown
+#
+interface NULL0
+#
+ip route-static 0.0.0.0 0.0.0.0 {{DEFAULT_GATEWAY}}
+#
+snmp-agent
+snmp-agent local-engineid 800007DB03000000000000
+snmp-agent community read cipher {{SNMP_COMMUNITY}}
+snmp-agent sys-info location {{LOCATION}}
+snmp-agent sys-info contact {{CONTACT}}
+#
+ntp-service server disable
+ntp-service unicast-server {{NTP_SERVER1}}
+ntp-service unicast-server {{NTP_SERVER2}}
+#
+ssh server enable
+stelnet server enable
+#
+user-interface con 0
+ authentication-mode aaa
+user-interface vty 0 4
+ authentication-mode aaa
+ user privilege level 15
+ protocol inbound ssh
+#
+port-group group-member GigabitEthernet
+#
+stp enable
+stp mode rstp
+#
+lldp enable
+#
+# Fin de configuration
+return
