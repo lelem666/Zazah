@@ -1,0 +1,23 @@
+# Juniper Switch Template
+system {
+    host-name {{hostname}};
+}
+interfaces {
+    {{uplink_interface}} {
+        unit 0 {
+            family ethernet-switching {
+                interface-mode trunk;
+            }
+        }
+    }
+    {{access_interface}} {
+        unit 0 {
+            family ethernet-switching {
+                interface-mode access;
+                vlan {
+                    members {{access_vlan}};
+                }
+            }
+        }
+    }
+}

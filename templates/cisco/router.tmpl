@@ -1,0 +1,11 @@
+! Cisco Router Template
+hostname {{hostname}}
+!
+interface {{wan_interface}}
+ description WAN
+ ip address {{wan_ip}} {{wan_mask}}
+ no shutdown
+!
+router ospf 1
+ network {{ospf_network}} area {{ospf_area}}
+!

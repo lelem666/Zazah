@@ -1,0 +1,1 @@
+/usr/bin/c++ -Xlinker --dependency-file=CMakeFiles/netcfg-gen.dir/link.d "CMakeFiles/netcfg-gen.dir/src/main.cpp.o" -o netcfg-gen
