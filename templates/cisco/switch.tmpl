@@ -1,0 +1,12 @@
+! Cisco Switch Template
+hostname {{hostname}}
+!
+interface {{uplink_interface}}
+ description Uplink
+ switchport mode trunk
+!
+interface {{access_interface}}
+ description Access Port
+ switchport mode access
+ switchport access vlan {{access_vlan}}
+!
